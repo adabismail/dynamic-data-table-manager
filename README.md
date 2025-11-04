@@ -2,9 +2,15 @@
 
 A comprehensive, production-ready data table manager built with Next.js, Redux Toolkit, and Material UI (MUI). This project demonstrates a robust frontend architecture for managing complex state, handling dynamic UI, and implementing real-world features like import/export, search, and inline editing.
 
-![Data Table Preview](httpsA-screenshot-or-gif-of-your-app-in-action-would-go-here)
-*(Hint: Add a screenshot or a quick GIF of your final application here!)*
+## 📸 Screenshots
 
+A preview of the application's light and dark modes, and the "Manage Columns" feature.
+
+| Light Mode | Dark Mode | Manage Columns |
+| :---: | :---: | :---: |
+| ![Light Mode Preview](./screenshots/light_mode.png) | ![Dark Mode Preview](./screenshots/dark_mode.png) | ![Column Edits Preview](./screenshots/columns_edits.png) |
+
+---
 ---
 
 ## ✨ Core Features
