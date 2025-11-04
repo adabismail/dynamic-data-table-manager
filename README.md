@@ -57,5 +57,5 @@ To get a local copy up and running, follow these simple steps.
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/adabismail/dynamic_table.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git)
-cd dynamic-data-table
+git clone https://github.com/adabismail/dynamic-data-table-manager.git
+cd dynamic-data-table-manager
